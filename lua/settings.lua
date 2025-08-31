@@ -32,3 +32,4 @@ vim.o.inccommand = 'split'
 vim.o.grepprg = "rg --vimgrep"
 vim.o.grepformat = "%f:%l:%c:%m"
 
+vim.o.signcolumn = "yes"
