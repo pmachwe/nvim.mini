@@ -15,7 +15,7 @@ let OmniCpp_ShowScopeInAbbr     = 0 "do not show namespace in pop-up
 let OmniCpp_ShowPrototypeInAbbr = 1 "show prototype in pop-up
 let OmniCpp_ShowAccess          = 1 "show access in pop-up
 let OmniCpp_SelectFirstItem     = 1 "select first item in pop-up
-set completeopt=menuone,menu,longest
+" set completeopt=menuone,menu,longest
 
 nnoremap <buffer> <F4> :call UpdateTags()
 nnoremap <buffer> <F5> :make<CR>
